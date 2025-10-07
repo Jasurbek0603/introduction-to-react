@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+/* hero  */
+.container {
+  width: 1440px;
+  height: 533px;
+  background-color: #0eb4c1;
+}
+.hero {
+  display: flex;
+  flex-direction: row;
+  gap: 177px;
+}
+
+.hero-img {
+  margin-right: 170px;
+  margin-top: 29px;
+}
+.hero-title {
+  font-family: Open Sans Condensed;
+  font-size: 36px;
+  line-height: 120%;
+  letter-spacing: 0px;
+  width: 500px;
+  height: 86px;
+  color: #ffffff;
+  margin-top: 120px;
+  margin-left: 170px;
+}
+.hero-text {
+  font-family: Open Sans;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  width: 440px;
+  height: 108px;
+  color: #ffffff;
+  padding-top: 16px;
+  margin-left: 170px;
+  margin-bottom: 36px;
+}
+.hero-button {
+  font-family: Open Sans Condensed;
+  font-size: 15px;
+  line-height: 150%;
+  letter-spacing: 2px;
+  width: 189px;
+  height: 47px;
+  background-color: #de2e54;
+  color: #ffffff;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 2px;
+  margin-left: 170px;
+  margin-top: 36px;
+}
+
+/* cta  */
+
+.cta-container {
+  width: 1440px;
+  height: 253px;
+  background-color: #0eb4c1;
+  margin-top: 66px;
+}
+.cta-title {
+  font-family: Open Sans Condensed;
+  font-size: 35px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  width: 400px;
+  height: 43px;
+  margin-left: 537px;
+  color: #ffffff;
+  padding-top: 64px;
+}
+.cta-connecting {
+  display: flex;
+  gap: 40px;
+  margin-left: 496px;
+}
+.cta-connection {
+  font-family: Open Sans Condensed;
+  font-size: 15px;
+  line-height: 120%;
+  letter-spacing: 2px;
+  background-color: #0eb4c1;
+  padding: 12px 24px;
+  text-decoration: none;
+  border: 2px solid white;
+  border-radius: 8px;
+  color: #ffffff;
+}
+
+/* footer  */
+.footer-container {
+  width: 1440px;
+  height: 98px;
+  background-color: #222222;
+  margin-top: 66px;
+}
+.footer-wrapper {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  gap: 418px;
+}
+.footer-img {
+  margin-left: 170px;
+}
+
+.footer-navbar {
+  display: flex;
+  gap: 32px;
+  width: 497px;
+  height: 21px;
+}
+.footer-service {
+  font-family: Open Sans;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 2px;
+  width: 96px;
+  height: 21px;
+  text-decoration: none;
+  color: #ffffff;
+}
